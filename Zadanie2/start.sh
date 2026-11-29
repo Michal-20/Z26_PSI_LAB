@@ -1,5 +1,5 @@
 #!/bin/bash
-# Uzycie: ./test.sh <strata_klienta_%> <strata_serwera_%>
+# Uzycie: ./start.sh <strata_klienta_%> <strata_serwera_%>
 docker compose up --build -d
 docker exec z34_udp_client tc qdisc add dev eth0 root netem loss $1%
 docker exec z34_udp_server tc qdisc add dev eth0 root netem loss $2%
