@@ -2,4 +2,4 @@ FROM gcc:4.9
 COPY . /Client
 WORKDIR /Client/
 RUN gcc -o udp_client udp_client.c
-CMD ["./udp_client", "z34_server", "8081"]
+CMD ["./udp_client", "z34_server", "8081", "10", "2000"]
