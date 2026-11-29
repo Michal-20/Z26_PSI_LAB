@@ -21,3 +21,14 @@ Aby uruchomić całe zadania należy skopiować potrzebne pliki: folder Client i
 ```bash
 docker compose up --build
 ```
+
+Zadanie 2
+Aby uruchomić zadanie drugie wraz z parametrami straty należy uruchomić skrypt start.sh, który sam zbuduje kontenery oraz zapewni stratę pakietów o wartościach podanych jako argumenty: ./start.sh <strata_klienta_%> <strata_serwera_%>
+```bash
+./start.sh 30 30
+```
+Skrypt należy uruchomić z katalogu w którym się znajduje.
+Może być wymagane wcześniejsze danie uprawnień
+```bash
+chmod +x start.sh
+```
