@@ -1,0 +1,5 @@
+FROM gcc:4.9
+COPY . /Sockets
+WORKDIR /Sockets/
+RUN gcc -o tcp_client tcp_client.c
+CMD  ["./tcp_client", "z34_server", "8080"]
